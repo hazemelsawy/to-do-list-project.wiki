@@ -14,9 +14,9 @@
 <h2 id="introduction">Introduction</h2>
 <p>Todo-list-app is an application that allows to manage a list of tasks to do. It performs adding, updating, deleting and toggling state of each task. It has minimalistic design and basic functionality.
 You can see it working here:</p>
-<p><em><a href="https://github.com/hazemelsawy/to-do-list/">https://github.com/hazemelsawy/to-do-list/</a></em></p>
-<p>The app repository is available here:</p>
 <p><em><a href="http://www.elsawy.me/openclassrooms/p8/">http://www.elsawy.me/openclassrooms/p8/</a></em></p>
+<p>The app repository is available here:</p>
+<p><em><a href="https://github.com/hazemelsawy/to-do-list/">https://github.com/hazemelsawy/to-do-list/</a></em></p>
 <p>App is a kind of model showing how to implement MVC approach in JavaScript. Model, Controller, View (MVC) methodology separates data logic (model) from display functionality (View) and manages them using separate entity (Controller).</p>
 <p>The managing part of program (Controller) is responsible for:
 1.  listening to user actions from View,
@@ -125,7 +125,7 @@ return id;
 
 <h2 id="audit">Audit</h2>
 <p>Basing on audit analysis it can be stated that page loads fast, uses small amount of memory and displays content immediately. It is based only on <code>html</code>, <code>css</code> and <code>vanilla javascript</code> sources and doesn't require any media files, like images or video as well as fonts or heavy and complicated style files.</p>
-<p>Audit was performed using <strong><em>Developer Tools</em></strong> in <strong><em>Chrome</em></strong> browser (v.64, 64-bit) on Windows 10 machine. Tested page was hosted on the following link <a href="http://www.elsawy.me/openclassrooms/p8/">http://www.elsawy.me/openclassrooms/p8/</a>.</p>
+<p>Audit was performed using <strong><em>Developer Tools</em></strong> in <strong><em>Chrome</em></strong> browser (v. 76.0.3809.132, 64-bit) on MacOS machine. Tested page was hosted on the following link <a href="http://www.elsawy.me/openclassrooms/p8/">http://www.elsawy.me/openclassrooms/p8/</a>.</p>
 <h3 id="loading">Loading</h3>
 <p><em>(The worst achieved result)</em></p>
 <ul>
